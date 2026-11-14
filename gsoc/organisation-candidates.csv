@@ -1,0 +1,11 @@
+organisation,fit,url,programme_2027,next_check
+NumFOCUS,"Python, scientific ML, performance",https://summerofcode.withgoogle.com/programs/2026/organizations/numfocus,UNCONFIRMED,Revisit 2027 participant/sub-org and newcomer tasks
+Machine Learning for Science (ML4SCI),"AI for science, aeronautical/physics transfer",https://summerofcode.withgoogle.com/programs/2026/organizations/machine-learning-for-science-ml4sci,UNCONFIRMED,Find concrete 2027 project and qualification tasks
+Python Software Foundation,"Python ecosystem, quality, library fixes",https://python-gsoc.org/,UNCONFIRMED,"Pick actual suborg, not PSF generally"
+Kubeflow,ML infrastructure and agent/MCP developer tools,https://summerofcode.withgoogle.com/programs/2026/organizations,UNCONFIRMED,Review project complexity/hardware before selection
+OpenVINO Toolkit,Efficient inference and deployment,https://summerofcode.withgoogle.com/programs/2026/organizations,UNCONFIRMED,Avoid impossible GPU-only qualifier on laptop
+Apache Software Foundation,"Backend, data systems, software infra",https://summerofcode.withgoogle.com/programs/2026/organizations,UNCONFIRMED,Choose ONE Apache project and communication channel
+CNCF,"Cloud-native, observability, AI-serving infra",https://summerofcode.withgoogle.com/programs/2026/organizations,UNCONFIRMED,Look for beginner-friendly scoped issues
+Wikimedia Foundation,"Search, NLP, interfaces, public data",https://summerofcode.withgoogle.com/programs/2026/organizations,UNCONFIRMED,Check language/issue fit and ethics
+INCF,"Neuroinformatics, ML, scientific software",https://incf.org/activities/gsoc,UNCONFIRMED,Study past ideas and contributor prerequisites
+SymPy,"Math, symbolic algorithms, Python",https://summerofcode.withgoogle.com/programs/2026/organizations,UNCONFIRMED,Pick math bugs only after foundational strengthening

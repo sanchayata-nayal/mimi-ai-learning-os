@@ -1,0 +1,29 @@
+legacy_id,canonical_resource,original_url,original_title,note
+MAT01,R003,https://stat110.hsites.harvard.edu/,STAT 110: Probability,Course identity cross-map; keep original edition/link; no completion inferred.
+MAT02,R003,https://stat110.hsites.harvard.edu/youtube,STAT 110 lecture index,Course identity cross-map; keep original edition/link; no completion inferred.
+MAT03,R001,https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab,Essence of Linear Algebra,Course identity cross-map; keep original edition/link; no completion inferred.
+ML01,R007,https://see.stanford.edu/Course/CS229,CS229 Machine Learning (SEE archives),Course identity cross-map; keep original edition/link; no completion inferred.
+ML02,R006,https://www.deeplearning.ai/specializations/machine-learning,Machine Learning Specialization,Course identity cross-map; keep original edition/link; no completion inferred.
+DL01,R016,https://www.deeplearning.ai/specializations/deep-learning,Deep Learning Specialization,Course identity cross-map; keep original edition/link; no completion inferred.
+DL02,R014,https://karpathy.ai/zero-to-hero.html,Neural Networks: Zero to Hero,Course identity cross-map; keep original edition/link; no completion inferred.
+DL03,R015,https://introtodeeplearning.com/,6.S191 Introduction to Deep Learning (2026),Course identity cross-map; keep original edition/link; no completion inferred.
+DL04,R009,https://d2l.ai/,Interactive book (D2L),Course identity cross-map; keep original edition/link; no completion inferred.
+DL05,R018,https://docs.pytorch.org/tutorials/beginner/basics/intro.html,Official Learn the Basics,Course identity cross-map; keep original edition/link; no completion inferred.
+DL06,R050,https://course.fast.ai/,Practical Deep Learning for Coders,Course identity cross-map; keep original edition/link; no completion inferred.
+DL07,R043,https://cs231n.stanford.edu/,CS231n Deep Learning for Computer Vision,Course identity cross-map; keep original edition/link; no completion inferred.
+NLP01,R019,https://web.stanford.edu/class/cs224n/,CS224N NLP with Deep Learning,Course identity cross-map; keep original edition/link; no completion inferred.
+NLP02,R022,https://bulletin.stanford.edu/courses/2054181,CS224U Natural Language Understanding,Course identity cross-map; keep original edition/link; no completion inferred.
+NLP03,R021,https://nlp.stanford.edu/IR-book/,Introduction to Information Retrieval,Course identity cross-map; keep original edition/link; no completion inferred.
+NLP04,R029,https://huggingface.co/learn,LLM Course,Course identity cross-map; keep original edition/link; no completion inferred.
+LLM01,R026,https://web.stanford.edu/class/cs25/,CS25 Transformers United V6,Course identity cross-map; keep original edition/link; no completion inferred.
+LLM02,R025,https://cs336.stanford.edu/,CS336 Language Modeling from Scratch (2026),Course identity cross-map; keep original edition/link; no completion inferred.
+LLM03,R027,https://www.youtube.com/watch?v=kCc8FmEb1nY,Let’s Build GPT from Scratch,Course identity cross-map; keep original edition/link; no completion inferred.
+LLM04,R028,https://www.sebastianraschka.com/llms-from-scratch/,Build an LLM from Scratch companion,Course identity cross-map; keep original edition/link; no completion inferred.
+SYS01,R034,https://web.stanford.edu/class/cs329s/,CS329S Machine Learning Systems Design,Course identity cross-map; keep original edition/link; no completion inferred.
+SYS02,R035,https://fullstackdeeplearning.com/course/2022/,FSDL 2022 course,Course identity cross-map; keep original edition/link; no completion inferred.
+SYS03,R037,https://web.stanford.edu/class/cs246/,CS246 Mining Massive Datasets,Course identity cross-map; keep original edition/link; no completion inferred.
+AGT01,R030,https://huggingface.co/agents-course,Agents Course,Course identity cross-map; keep original edition/link; no completion inferred.
+RES01,R048,https://web.stanford.edu/class/cs330/,CS330 Deep Multi-Task and Meta Learning,Course identity cross-map; keep original edition/link; no completion inferred.
+RES02,R044,https://web.stanford.edu/class/cs224w/,CS224W Machine Learning with Graphs,Course identity cross-map; keep original edition/link; no completion inferred.
+RES03,R047,https://rail.eecs.berkeley.edu/deeprlcourse/,CS285 Deep Reinforcement Learning,Course identity cross-map; keep original edition/link; no completion inferred.
+OSS01,G001,https://developers.google.com/open-source/gsoc/faq,Google Summer of Code guidance,Course identity cross-map; keep original edition/link; no completion inferred.

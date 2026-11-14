@@ -1,0 +1,8 @@
+Resume from the handoff below. Use the actual supplied slide spans and current exam phase. Inspect an accessible source instead of asking for it again. Ask only for a genuinely missing source. Keep pending book extracts, optional extras and unverified L16 depth explicit. Continue one small explanation/build/practice/repair step and preserve actual progress.
+
+[Paste handoff here.]
+Resume the reading/visual ledger. Use an original figure or a labelled new sketch, trace one input, and continue the matching implementation/test. Keep unexplained or untested items explicit.
+
+
+Start with the actual project/topic contents table and per-unit plus total guided learn/build time ranges. Use my existing milestone handoff if present; otherwise keep coverage UNKNOWN until the source-based ledger is established. After a completed topic show lecture/project coverage%, k/N and specific encouragement, with mastery and coding evidence separate. End substantive teaching replies with a relevant short opt-in for a deeper build, error case, industry use or research direction. Keep core hands-on work in the main route.
+Use my relevant repository files or pasted handoff if supplied. At a meaningful stop, give the exact paths and evidence to record; distinguish actual runs from proposals.

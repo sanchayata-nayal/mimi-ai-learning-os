@@ -1,0 +1,13 @@
+checkpoint_id,subject,projected_session,projected_topic,expected_proof,actual_delivered_topic,actual_source_or_lms_date,learner_evidence,status
+LEC-01,LLMs for Generative AI,1,"LLM foundations: attention review, Transformer blocks, tokenization, architecture landscape",Text cleaning -> simple tokenizer -> next-token input-target pairs; draw attention shapes,,,,PROVISIONAL_AWAITING_LMS
+LEC-02,LLMs for Generative AI,2,"Pretraining: objectives, data pipeline, CPT, domain adaptation, scaling laws",Train a tiny bigram or MLP language model; separate train and validation; log learning curve,,,,PROVISIONAL_AWAITING_LMS
+LEC-03,LLMs for Generative AI,3,"Architecture advances: RMSNorm, RoPE, GELU/GLU/SwiGLU, MoE basics",Compare LayerNorm/RMSNorm on tiny input; implement RoPE toy transform and test shapes,,,,PROVISIONAL_AWAITING_LMS
+LEC-04,Conversational AI,1,"Chatbot-to-agent lifecycle, architecture, NLU/NLG, conversation management","Deterministic state machine conversation flow, 5-turn test cases",,,,PROVISIONAL_AWAITING_LMS
+LEC-05,Conversational AI,2,"Embeddings, BM25, dense search, ANN/HNSW, hybrid search/RRF","Build inverted index and BM25 from scratch; use mock dense scores for RRF, then optional embedding model",,,,PROVISIONAL_AWAITING_LMS
+LEC-06,Conversational AI,3,"Model landscape / cost: SLM, MoE, SSM, quantization, KV cache, routing","Decision table for model, context, token cost, caching; unit-test simple routing policy",,,,PROVISIONAL_AWAITING_LMS
+LEC-07,NLP Applications,1,Overview of real-world NLP tasks and evaluation,Create 20-example synthetic task fixture with expected labels and baseline metric,,,,PROVISIONAL_AWAITING_LMS
+LEC-08,NLP Applications,2,"Spell checking, grammar checking",Implement edit-distance typo candidates with ranking; 10 positive and 10 edge tests,,,,PROVISIONAL_AWAITING_LMS
+LEC-09,NLP Applications,3,"Naive RAG, Graph RAG, agentic RAG",Compare three retrieval *designs* and build simple citation-aware retrieval-only baseline; log unsupported answers,,,,PROVISIONAL_AWAITING_LMS
+LEC-10,ML System Optimization,1,"Time/space complexity, latency, throughput, speedup, Amdahl law",Implement timing harness and Amdahl model; repeat benchmark 5+ runs,,,,PROVISIONAL_AWAITING_LMS
+LEC-11,ML System Optimization,2,"Parallelization paradigms: data, task, algorithm-specific","Compare sequential and threaded/process CPU workload, record overhead and workload size",,,,PROVISIONAL_AWAITING_LMS
+LEC-12,ML System Optimization,3,"Hardware architectures: multi-core, GPU/TPU, memory/bus hierarchy",Measure CPU array operation throughput/size; annotate compute vs memory bottleneck,,,,PROVISIONAL_AWAITING_LMS

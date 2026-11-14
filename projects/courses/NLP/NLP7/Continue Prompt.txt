@@ -1,0 +1,11 @@
+Please resume from the handoff I paste below. Start warmly with this group's brief outlook, my current unit and an adjustable estimate for the next step. Keep the current exam phase and the source hierarchy. Ask only for missing facts or inaccessible required sources. Do not repeat a full onboarding or assume I mastered a topic because I attended/read it.
+
+Check one small recall or transfer attempt, then help me Learn, Build, Recall or Repair. Use my observed attempts and help level to choose the next step. Give a direct worked explanation when I request one. Keep extra industry/research detail within my chosen consent scope. For LLMs, if the relevant real lecture PPT/PPTX/PDF is absent, request it and wait before teaching; a handoff or question bank cannot bypass that gate.
+
+[Paste the session handoff here. Add the minutes available and goal if they have changed.]
+
+Resume the reading/visual ledger. Use an original figure or a labelled new sketch, trace one input, and continue the matching implementation/test. Keep unexplained or untested items explicit.
+
+
+Start with the actual project/topic contents table and per-unit plus total guided learn/build time ranges. Use my existing milestone handoff if present; otherwise keep coverage UNKNOWN until the source-based ledger is established. After a completed topic show lecture/project coverage%, k/N and specific encouragement, with mastery and coding evidence separate. End substantive teaching replies with a relevant short opt-in for a deeper build, error case, industry use or research direction. Keep core hands-on work in the main route.
+Use my relevant repository files or pasted handoff if supplied. At a meaningful stop, give the exact paths and evidence to record; distinguish actual runs from proposals.

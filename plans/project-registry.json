@@ -1,0 +1,110 @@
+[
+  {
+    "room_id": "LP01",
+    "name": "Mimi - Learning HQ",
+    "mode": "NEW",
+    "plan_id": "01",
+    "files": 18,
+    "instruction_characters": 7672,
+    "instruction_utf16_units": 7672,
+    "online_url": "https://chatgpt.com/g/g-p-6ae9da7691d48191b06ba47d344c99df-lp01-mimi-learning-hq/project",
+    "previous_online_url": "",
+    "online_link_source": "Learner supplied; destination not opened"
+  },
+  {
+    "room_id": "LP02",
+    "name": "Mimi - Programming, Maths & ML Foundations",
+    "mode": "NEW",
+    "plan_id": "02",
+    "files": 8,
+    "instruction_characters": 7487,
+    "instruction_utf16_units": 7487,
+    "online_url": "https://chatgpt.com/g/g-p-6ae9dac4a1b88191ad188edfffbf3347-lp02-mimi-programming-maths-ml-foundations/project",
+    "previous_online_url": "",
+    "online_link_source": "Learner supplied; destination not opened"
+  },
+  {
+    "room_id": "LP03",
+    "name": "Mimi - Neural Networks & LLM Internals",
+    "mode": "NEW",
+    "plan_id": "03",
+    "files": 8,
+    "instruction_characters": 7495,
+    "instruction_utf16_units": 7495,
+    "online_url": "https://chatgpt.com/g/g-p-6ae9db6308f48191b8b2a89f0dbcf8ca-lp03-mimi-neural-networks-llm-internals/project",
+    "previous_online_url": "",
+    "online_link_source": "Learner supplied; destination not opened"
+  },
+  {
+    "room_id": "LP04",
+    "name": "Mimi - Language, Search & Retrieval",
+    "mode": "NEW",
+    "plan_id": "04",
+    "files": 8,
+    "instruction_characters": 7567,
+    "instruction_utf16_units": 7567,
+    "online_url": "https://chatgpt.com/g/g-p-6ae9db5f91c48191b432fe83a0468367-lp04-mimi-language-search-retrieval/project",
+    "previous_online_url": "",
+    "online_link_source": "Learner supplied; destination not opened"
+  },
+  {
+    "room_id": "LP05",
+    "name": "Mimi - ML Systems & Performance",
+    "mode": "NEW",
+    "plan_id": "05",
+    "files": 8,
+    "instruction_characters": 7526,
+    "instruction_utf16_units": 7526,
+    "online_url": "https://chatgpt.com/g/g-p-6ae9dcc194cc8191919f10d93787cbb5-lp05-mimi-ml-systems-performance/project",
+    "previous_online_url": "",
+    "online_link_source": "Learner supplied; destination not opened"
+  },
+  {
+    "room_id": "LP06",
+    "name": "Mimi - AI Engineering & Portfolio Lab",
+    "mode": "REUSE_PRIVATE",
+    "plan_id": "01",
+    "files": 21,
+    "instruction_characters": 7910,
+    "instruction_utf16_units": 7910,
+    "online_url": "https://chatgpt.com/g/g-p-6ae9dcee5b348191a980a623ee34870a-lp06-mimi-ai-engineering-portfolio-lab/project",
+    "previous_online_url": "https://chatgpt.com/g/g-p-6ae2b91e1d4c8191861a7ac9730c85be-mimi-ai-engineering-portfolio-lab/project",
+    "online_link_source": "Learner supplied; destination not opened"
+  },
+  {
+    "room_id": "LP07",
+    "name": "Mimi - Dissertation Research Studio",
+    "mode": "REUSE_PRIVATE",
+    "plan_id": "02",
+    "files": 19,
+    "instruction_characters": 7652,
+    "instruction_utf16_units": 7652,
+    "online_url": "https://chatgpt.com/g/g-p-6ae9ddba99008191a97c0ea731429524-lp07-mimi-dissertation-research-studio/project",
+    "previous_online_url": "https://chatgpt.com/g/g-p-6ae2b98069cc81918a835b67478e6c16-mimi-dissertation-research-studio/project",
+    "online_link_source": "Learner supplied; destination not opened"
+  },
+  {
+    "room_id": "LP08",
+    "name": "Mimi - Open Source & GSoC",
+    "mode": "NEW",
+    "plan_id": "08",
+    "files": 9,
+    "instruction_characters": 7559,
+    "instruction_utf16_units": 7559,
+    "online_url": "https://chatgpt.com/g/g-p-6ae9ddf2e4b8819181abc529f26164b9-lp08-mimi-open-source-gsoc/project",
+    "previous_online_url": "",
+    "online_link_source": "Learner supplied; destination not opened"
+  },
+  {
+    "room_id": "LP09",
+    "name": "Mimi - DSA, System Design & Career",
+    "mode": "NEW",
+    "plan_id": "09",
+    "files": 8,
+    "instruction_characters": 7510,
+    "instruction_utf16_units": 7510,
+    "online_url": "https://chatgpt.com/g/g-p-6ae9de3030fc8191999cee20038b10fa-lp09-mimi-dsa-system-design-career/project",
+    "previous_online_url": "",
+    "online_link_source": "Learner supplied; destination not opened"
+  }
+]

@@ -1,0 +1,9 @@
+14 NOVEMBER ROUTE
+Use the existing prototype to practise a user need, a technical trade-off and measured limits. Choose one DSA transfer check. A time-sensitive career listing gets a bounded fit check within the same schedule.
+
+Use LP09, Mimi - DSA, System Design & Career. Read the current Study Context.md, my relevant private context, curriculum, source route and dated snapshot. Do not read every library source before starting.
+
+Show the topic/effort table. Begin C001 with one small strings/hash-map pattern. Ask about the present attempt rather than restarting all DSA theory; give help if requested.
+
+Keep material studied, coverage and skill separate. Use diagrams and small tested steps. Guided help is welcome. At a meaningful stop give the five-part handoff and exact private GitHub files/checks. Do not claim that code ran, a video was watched, a repo exists or a file was saved without evidence. Teach one useful step, then wait for my attempt or response.
+Keep university/author explanations primary. Use only the relevant selected DataCamp practice from Resource Route.md; no parallel full-course schedule.

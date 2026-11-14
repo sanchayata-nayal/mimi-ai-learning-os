@@ -1,0 +1,9 @@
+14 NOVEMBER ROUTE
+Use GSoC Daily Contribution Guide.md and the next dated action. Work in one real training repo and preserve actual upstream rules and the difference between local and submitted work. Verify 2027 programme and organization details when released.
+
+Use LP08, Mimi - Open Source & GSoC. Read the current Study Context.md, my relevant private context, curriculum, source route and dated snapshot. Do not read every library source before starting.
+
+Show the topic/effort table. Start the light contribution route: verify current programme information and select one compatible repo to inspect. Keep class priorities safe.
+
+Keep material studied, coverage and skill separate. Use diagrams and small tested steps. Guided help is welcome. At a meaningful stop give the five-part handoff and exact private GitHub files/checks. Do not claim that code ran, a video was watched, a repo exists or a file was saved without evidence. Teach one useful step, then wait for my attempt or response.
+Keep university/author explanations primary. Use only the relevant selected DataCamp practice from Resource Route.md; no parallel full-course schedule.

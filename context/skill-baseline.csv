@@ -1,0 +1,770 @@
+﻿id,batch,skill,self_rating,rating_text
+P01,1. Programming,Python fundamentals,2,Basic
+P02,1. Programming,Python intermediate,1,Recognition
+P03,1. Programming,Python coding fluency,1,Recognition
+P04,1. Programming,JavaScript,0,Unknown
+P05,1. Programming,TypeScript,2,Basic
+P06,1. Programming,Java,3,Independent
+P07,1. Programming,C++,0,Unknown
+P08,1. Programming,Go,0,Unknown
+P09,1. Programming,OOP and SOLID,2,Basic
+P10,1. Programming,Functional programming,1,Recognition
+P11,1. Programming,Concurrency fundamentals,1,Recognition
+P12,1. Programming,Debugging,1,Recognition
+P13,1. Programming,Profiling and optimization,1,Recognition
+P14,1. Programming,Git and code collaboration,1,Recognition
+D01,2. DSA,Time and space complexity,0,Unknown
+D02,2. DSA,Arrays and matrices,0,Unknown
+D03,2. DSA,Strings,0,Unknown
+D04,2. DSA,Hash maps and sets,0,Unknown
+D05,2. DSA,Sorting,0,Unknown
+D06,2. DSA,Binary search,0,Unknown
+D07,2. DSA,Recursion,0,Unknown
+D08,2. DSA,Data structure selection,0,Unknown
+D09,2. DSA,Two pointers,0,Unknown
+D10,2. DSA,Sliding window,0,Unknown
+D11,2. DSA,Prefix sums and difference arrays,0,Unknown
+D12,2. DSA,"Stacks, queues and deques",0,Unknown
+D13,2. DSA,Linked lists,0,Unknown
+D14,2. DSA,Heaps and priority queues,0,Unknown
+D15,2. DSA,Intervals and sweep line,0,Unknown
+D16,2. DSA,Monotonic stack and queue,0,Unknown
+D17,2. DSA,Greedy algorithms,0,Unknown
+D18,2. DSA,Backtracking,0,Unknown
+D19,2. DSA,Binary search on answers,0,Unknown
+D20,2. DSA,Divide and conquer / Quickselect,0,Unknown
+D21,2. DSA,Binary trees,0,Unknown
+D22,2. DSA,Binary search trees,0,Unknown
+D23,2. DSA,Tries,0,Unknown
+D24,2. DSA,Graph representation and traversal,0,Unknown
+D25,2. DSA,Graph cycles and topological sorting,0,Unknown
+D26,2. DSA,Union-Find / DSU,0,Unknown
+D27,2. DSA,Shortest paths,0,Unknown
+D28,2. DSA,Minimum spanning trees,0,Unknown
+D29,2. DSA,Advanced graph patterns,0,Unknown
+D30,2. DSA,Dynamic programming fundamentals,0,Unknown
+D31,2. DSA,Dynamic programming patterns,0,Unknown
+D32,2. DSA,Bit manipulation,0,Unknown
+D33,2. DSA,Math and number theory,0,Unknown
+D34,2. DSA,Range-query structures,0,Unknown
+D35,2. DSA,Advanced string algorithms,0,Unknown
+D36,2. DSA,Algorithm correctness and proofs,0,Unknown
+D37,2. DSA,Coding interview execution,0,Unknown
+B01,3. Backend/Databases,Backend fundamentals,2,Basic
+B02,3. Backend/Databases,Java backend development,3,Independent
+B03,3. Backend/Databases,Spring Boot / Spring,3,Independent
+B04,3. Backend/Databases,Node.js backend,0,Unknown
+B05,3. Backend/Databases,Python backend frameworks,3,Independent
+B06,3. Backend/Databases,Clean architecture and layered design,3,Independent
+B07,3. Backend/Databases,Design patterns,0,Unknown
+B08,3. Backend/Databases,Asynchronous backend programming,1,Recognition
+B09,3. Backend/Databases,HTTP and REST fundamentals,3,Independent
+B10,3. Backend/Databases,REST API implementation,3,Independent
+B11,3. Backend/Databases,API design quality,3,Independent
+B12,3. Backend/Databases,Request validation and serialization,3,Independent
+B13,3. Backend/Databases,OpenAPI / Swagger,1,Recognition
+B14,3. Backend/Databases,"Pagination, filtering and sorting",2,Basic
+B15,3. Backend/Databases,Authentication and authorization,1,Recognition
+B16,3. Backend/Databases,OAuth 2.0 and OpenID Connect,1,Recognition
+B17,3. Backend/Databases,gRPC and Protocol Buffers,0,Unknown
+B18,3. Backend/Databases,GraphQL,0,Unknown
+B19,3. Backend/Databases,WebSockets and real-time APIs,1,Recognition
+B20,3. Backend/Databases,Webhooks and integration APIs,1,Recognition
+B21,3. Backend/Databases,Error handling and resilience,2,Basic
+B22,3. Backend/Databases,Idempotency and duplicate handling,1,Recognition
+B23,3. Backend/Databases,Caching fundamentals,1,Recognition
+B24,3. Backend/Databases,Background jobs and queues,1,Recognition
+B25,3. Backend/Databases,Rate limiting and throttling,1,Recognition
+B26,3. Backend/Databases,Backend testing,1,Recognition
+B27,3. Backend/Databases,API debugging and troubleshooting,3,Independent
+B28,3. Backend/Databases,Backend performance,1,Recognition
+B29,3. Backend/Databases,SQL fundamentals,3,Independent
+B30,3. Backend/Databases,SQL joins and aggregations,2,Basic
+B31,3. Backend/Databases,Advanced SQL,1,Recognition
+B32,3. Backend/Databases,Relational database design,2,Basic
+B33,3. Backend/Databases,Indexes and query optimization,0,Unknown
+B34,3. Backend/Databases,Database transactions and ACID,0,Unknown
+B35,3. Backend/Databases,Isolation levels and locking,0,Unknown
+B36,3. Backend/Databases,ORMs and database migrations,0,Unknown
+B37,3. Backend/Databases,NoSQL databases,2,Basic
+B38,3. Backend/Databases,Redis and in-memory stores,1,Recognition
+B39,3. Backend/Databases,Database operations,1,Recognition
+B40,3. Backend/Databases,Data pipelines and ETL/ELT basics,0,Unknown
+F01,4. Frontend/Web,HTML and semantic HTML,3,Independent
+F02,4. Frontend/Web,CSS fundamentals,2,Basic
+F03,4. Frontend/Web,Modern CSS layout,2,Basic
+F04,4. Frontend/Web,Responsive design,1,Recognition
+F05,4. Frontend/Web,Browser rendering pipeline,1,Recognition
+F06,4. Frontend/Web,DOM events,0,Unknown
+F07,4. Frontend/Web,Browser networking and storage,1,Recognition
+F08,4. Frontend/Web,Cross-browser compatibility,1,Recognition
+F09,4. Frontend/Web,Accessibility and WCAG,2,Basic
+F10,4. Frontend/Web,Forms and input handling,2,Basic
+F11,4. Frontend/Web,Internationalization,0,Unknown
+F12,4. Frontend/Web,React fundamentals,0,Unknown
+F13,4. Frontend/Web,React state and hooks,0,Unknown
+F14,4. Frontend/Web,React effects and lifecycle,0,Unknown
+F15,4. Frontend/Web,React reconciliation / Fiber,0,Unknown
+F16,4. Frontend/Web,React rendering optimization,0,Unknown
+F17,4. Frontend/Web,Global client state,0,Unknown
+F18,4. Frontend/Web,Server-state management,0,Unknown
+F19,4. Frontend/Web,Frontend routing,1,Recognition
+F20,4. Frontend/Web,Error boundaries and Suspense,0,Unknown
+F21,4. Frontend/Web,React memory leaks,0,Unknown
+F22,4. Frontend/Web,React Profiler,0,Unknown
+F23,4. Frontend/Web,Angular fundamentals,1,Recognition
+F24,4. Frontend/Web,Angular advanced,1,Recognition
+F25,4. Frontend/Web,Next.js fundamentals,0,Unknown
+F26,4. Frontend/Web,Frontend application architecture,2,Basic
+F27,4. Frontend/Web,Design systems,1,Recognition
+F28,4. Frontend/Web,Micro-frontends and monorepos,0,Unknown
+F29,4. Frontend/Web,Large data tables,0,Unknown
+F30,4. Frontend/Web,Complex dashboard optimization,0,Unknown
+F31,4. Frontend/Web,Real-time frontend applications,1,Recognition
+F32,4. Frontend/Web,Dynamic theming,1,Recognition
+F33,4. Frontend/Web,API integration and contracts,1,Recognition
+F34,4. Frontend/Web,Frontend caching and retries,1,Recognition
+F35,4. Frontend/Web,Frontend authentication flows,0,Unknown
+F36,4. Frontend/Web,Frontend security,0,Unknown
+F37,4. Frontend/Web,Offline-capable applications,0,Unknown
+F38,4. Frontend/Web,Web performance metrics,0,Unknown
+F39,4. Frontend/Web,Initial page-load optimization,0,Unknown
+F40,4. Frontend/Web,Bundle optimization,0,Unknown
+F41,4. Frontend/Web,Rendering strategies,0,Unknown
+F42,4. Frontend/Web,Browser performance and memory tools,1,Recognition
+F43,4. Frontend/Web,Frontend monitoring,0,Unknown
+F44,4. Frontend/Web,Unit and component testing,0,Unknown
+F45,4. Frontend/Web,End-to-end UI testing,0,Unknown
+F46,4. Frontend/Web,Build and package tooling,1,Recognition
+F47,4. Frontend/Web,Frontend delivery and experiments,1,Recognition
+F48,4. Frontend/Web,Frontend system design,1,Recognition
+F49,4. Frontend/Web,SEO and web discovery,0,Unknown
+F50,4. Frontend/Web,Frontend technical communication,1,Recognition
+C01,5. CS/Networking,Binary and number systems,0,Unknown
+C02,5. CS/Networking,Computer hardware fundamentals,0,Unknown
+C03,5. CS/Networking,How programs execute,0,Unknown
+C04,5. CS/Networking,"Compilers, interpreters and JIT",0,Unknown
+C05,5. CS/Networking,Stack and heap memory,0,Unknown
+C06,5. CS/Networking,Memory management,0,Unknown
+C07,5. CS/Networking,Data representation and encoding,0,Unknown
+C08,5. CS/Networking,Floating-point arithmetic,0,Unknown
+C09,5. CS/Networking,Type systems and runtime behavior,0,Unknown
+C10,5. CS/Networking,OS and kernel fundamentals,0,Unknown
+C11,5. CS/Networking,Processes and threads,0,Unknown
+C12,5. CS/Networking,CPU scheduling,0,Unknown
+C13,5. CS/Networking,Concurrency vs parallelism,0,Unknown
+C14,5. CS/Networking,Race conditions and atomic operations,0,Unknown
+C15,5. CS/Networking,Synchronization,0,Unknown
+C16,5. CS/Networking,Deadlocks and starvation,0,Unknown
+C17,5. CS/Networking,Inter-process communication,0,Unknown
+C18,5. CS/Networking,Asynchronous and non-blocking I/O,0,Unknown
+C19,5. CS/Networking,Virtual memory,0,Unknown
+C20,5. CS/Networking,Memory and I/O performance,0,Unknown
+C21,5. CS/Networking,File systems,0,Unknown
+C22,5. CS/Networking,Linux command-line fundamentals,0,Unknown
+C23,5. CS/Networking,Shell scripting,0,Unknown
+C24,5. CS/Networking,Linux troubleshooting tools,0,Unknown
+C25,5. CS/Networking,Linux environment management,0,Unknown
+C26,5. CS/Networking,Users and permissions,0,Unknown
+C27,5. CS/Networking,Services and process lifecycle,0,Unknown
+C28,5. CS/Networking,OSI and TCP/IP models,0,Unknown
+C29,5. CS/Networking,IP addressing and subnetting,0,Unknown
+C30,5. CS/Networking,DNS,0,Unknown
+C31,5. CS/Networking,TCP,0,Unknown
+C32,5. CS/Networking,UDP and QUIC,0,Unknown
+C33,5. CS/Networking,TLS and HTTPS,0,Unknown
+C34,5. CS/Networking,HTTP protocol,0,Unknown
+C35,5. CS/Networking,HTTP/2 and HTTP/3,0,Unknown
+C36,5. CS/Networking,Proxies and gateways,0,Unknown
+C37,5. CS/Networking,Load balancing,0,Unknown
+C38,5. CS/Networking,CDNs and edge networks,0,Unknown
+C39,5. CS/Networking,CORS and same-origin policy,0,Unknown
+C40,5. CS/Networking,Cookies and sessions,0,Unknown
+C41,5. CS/Networking,WebSockets and Server-Sent Events,0,Unknown
+C42,5. CS/Networking,Network troubleshooting,0,Unknown
+C43,5. CS/Networking,Network reliability,0,Unknown
+C44,5. CS/Networking,Network security basics,0,Unknown
+C45,5. CS/Networking,Boolean logic and discrete mathematics,0,Unknown
+C46,5. CS/Networking,CPU cache and memory locality,0,Unknown
+C47,5. CS/Networking,Serialization and data formats,0,Unknown
+C48,5. CS/Networking,Hashing and data integrity,0,Unknown
+C49,5. CS/Networking,"Latency, throughput and capacity",0,Unknown
+C50,5. CS/Networking,End-to-end request lifecycle,0,Unknown
+S01,6. Systems/Distributed,Functional requirements,0,Unknown
+S02,6. Systems/Distributed,Non-functional requirements,0,Unknown
+S03,6. Systems/Distributed,Capacity estimation,0,Unknown
+S04,6. Systems/Distributed,High-level design (HLD),0,Unknown
+S05,6. Systems/Distributed,Low-level design (LLD),0,Unknown
+S06,6. Systems/Distributed,API and service contracts,0,Unknown
+S07,6. Systems/Distributed,Data modeling for systems,0,Unknown
+S08,6. Systems/Distributed,Architectural trade-offs,0,Unknown
+S09,6. Systems/Distributed,Common system design problems,0,Unknown
+S10,6. Systems/Distributed,System design interviews,0,Unknown
+S11,6. Systems/Distributed,Monoliths vs microservices,0,Unknown
+S12,6. Systems/Distributed,Synchronous vs asynchronous architecture,0,Unknown
+S13,6. Systems/Distributed,Stateless vs stateful services,0,Unknown
+S14,6. Systems/Distributed,Load balancing,0,Unknown
+S15,6. Systems/Distributed,Caching architecture,0,Unknown
+S16,6. Systems/Distributed,Content delivery networks,0,Unknown
+S17,6. Systems/Distributed,Database scaling,0,Unknown
+S18,6. Systems/Distributed,Sharding and partitioning,0,Unknown
+S19,6. Systems/Distributed,Replication architecture,0,Unknown
+S20,6. Systems/Distributed,Service discovery and API gateways,0,Unknown
+S21,6. Systems/Distributed,CAP theorem and PACELC,0,Unknown
+S22,6. Systems/Distributed,Consistency models,0,Unknown
+S23,6. Systems/Distributed,Quorum reads and writes,0,Unknown
+S24,6. Systems/Distributed,Consensus algorithms,0,Unknown
+S25,6. Systems/Distributed,Leader election and split-brain,0,Unknown
+S26,6. Systems/Distributed,Distributed transactions,0,Unknown
+S27,6. Systems/Distributed,Idempotency and exactly-once semantics,0,Unknown
+S28,6. Systems/Distributed,Distributed locks,0,Unknown
+S29,6. Systems/Distributed,Optimistic and pessimistic concurrency,0,Unknown
+S30,6. Systems/Distributed,Distributed clocks and event ordering,0,Unknown
+S31,6. Systems/Distributed,Conflict resolution,0,Unknown
+S32,6. Systems/Distributed,Partial failures,0,Unknown
+S33,6. Systems/Distributed,Fault tolerance and redundancy,0,Unknown
+S34,6. Systems/Distributed,Message brokers and queues,0,Unknown
+S35,6. Systems/Distributed,Message delivery guarantees,0,Unknown
+S36,6. Systems/Distributed,Apache Kafka,0,Unknown
+S37,6. Systems/Distributed,Stream processing,0,Unknown
+S38,6. Systems/Distributed,Event-driven architecture,0,Unknown
+S39,6. Systems/Distributed,Event sourcing and CQRS,0,Unknown
+S40,6. Systems/Distributed,Transactional outbox pattern,0,Unknown
+S41,6. Systems/Distributed,Batch vs stream processing,0,Unknown
+S42,6. Systems/Distributed,Search-system architecture,0,Unknown
+S43,6. Systems/Distributed,Real-time communication systems,0,Unknown
+S44,6. Systems/Distributed,"SLIs, SLOs and SLAs",0,Unknown
+S45,6. Systems/Distributed,Observability architecture,0,Unknown
+S46,6. Systems/Distributed,Load and performance testing,0,Unknown
+S47,6. Systems/Distributed,Rate limiting and quotas,0,Unknown
+S48,6. Systems/Distributed,Backpressure and flow control,0,Unknown
+S49,6. Systems/Distributed,Resilient deployment strategies,0,Unknown
+S50,6. Systems/Distributed,Multi-region and disaster recovery,0,Unknown
+S51,6. Systems/Distributed,Multi-tenancy and isolation,0,Unknown
+S52,6. Systems/Distributed,Security architecture,0,Unknown
+S53,6. Systems/Distributed,Performance and cost optimization,0,Unknown
+S54,6. Systems/Distributed,Architecture documentation,0,Unknown
+S55,6. Systems/Distributed,Production incident analysis,0,Unknown
+K01,7. Cloud/DevOps,Cloud computing fundamentals,1,Recognition
+K02,7. Cloud/DevOps,Cloud regions and availability zones,0,Unknown
+K03,7. Cloud/DevOps,Cloud architecture fundamentals,1,Recognition
+K04,7. Cloud/DevOps,Google Compute Engine,0,Unknown
+K05,7. Cloud/DevOps,Google Cloud Run,0,Unknown
+K06,7. Cloud/DevOps,Google Kubernetes Engine (GKE),0,Unknown
+K07,7. Cloud/DevOps,Google Cloud Functions,0,Unknown
+K08,7. Cloud/DevOps,Google Cloud Storage,0,Unknown
+K09,7. Cloud/DevOps,Cloud SQL and AlloyDB,0,Unknown
+K10,7. Cloud/DevOps,"Firestore, Bigtable and Spanner",1,Recognition
+K11,7. Cloud/DevOps,BigQuery,1,Recognition
+K12,7. Cloud/DevOps,Pub/Sub and Cloud Tasks,0,Unknown
+K13,7. Cloud/DevOps,GCP IAM and service accounts,0,Unknown
+K14,7. Cloud/DevOps,GCP VPC and network architecture,0,Unknown
+K15,7. Cloud/DevOps,Vertex AI and Gemini on GCP,0,Unknown
+K16,7. Cloud/DevOps,Google Cloud Observability,0,Unknown
+K17,7. Cloud/DevOps,"GCP cost, quotas and billing",0,Unknown
+K18,7. Cloud/DevOps,Google Cloud CLI and operations,0,Unknown
+K19,7. Cloud/DevOps,AWS cloud fundamentals,0,Unknown
+K20,7. Cloud/DevOps,AWS IAM and VPC,0,Unknown
+K21,7. Cloud/DevOps,AWS compute services,0,Unknown
+K22,7. Cloud/DevOps,AWS data services,0,Unknown
+K23,7. Cloud/DevOps,Amazon Bedrock and SageMaker,0,Unknown
+K24,7. Cloud/DevOps,Azure cloud fundamentals,1,Recognition
+K25,7. Cloud/DevOps,Azure AI services,1,Recognition
+K26,7. Cloud/DevOps,Multi-cloud architecture,0,Unknown
+K27,7. Cloud/DevOps,Docker fundamentals,0,Unknown
+K28,7. Cloud/DevOps,Docker networking and storage,0,Unknown
+K29,7. Cloud/DevOps,Docker Compose,0,Unknown
+K30,7. Cloud/DevOps,Container registries and security,0,Unknown
+K31,7. Cloud/DevOps,Container troubleshooting,0,Unknown
+K32,7. Cloud/DevOps,Kubernetes architecture,0,Unknown
+K33,7. Cloud/DevOps,Kubernetes workload resources,0,Unknown
+K34,7. Cloud/DevOps,Kubernetes networking,0,Unknown
+K35,7. Cloud/DevOps,Kubernetes Services and Ingress,0,Unknown
+K36,7. Cloud/DevOps,Kubernetes configuration,0,Unknown
+K37,7. Cloud/DevOps,Kubernetes scaling,0,Unknown
+K38,7. Cloud/DevOps,Kubernetes troubleshooting,0,Unknown
+K39,7. Cloud/DevOps,Helm,0,Unknown
+K40,7. Cloud/DevOps,Git workflows for delivery,1,Recognition
+K41,7. Cloud/DevOps,Continuous integration,1,Recognition
+K42,7. Cloud/DevOps,Continuous deployment,1,Recognition
+K43,7. Cloud/DevOps,Build artifacts and dependencies,1,Recognition
+K44,7. Cloud/DevOps,Terraform,0,Unknown
+K45,7. Cloud/DevOps,Other Infrastructure as Code,0,Unknown
+K46,7. Cloud/DevOps,Secrets management,1,Recognition
+K47,7. Cloud/DevOps,Application configuration,1,Recognition
+K48,7. Cloud/DevOps,Deployment strategies,0,Unknown
+K49,7. Cloud/DevOps,GitOps and configuration automation,0,Unknown
+K50,7. Cloud/DevOps,Environment management,0,Unknown
+K51,7. Cloud/DevOps,"Monitoring, logging and metrics",1,Recognition
+K52,7. Cloud/DevOps,Distributed tracing and OpenTelemetry,0,Unknown
+K53,7. Cloud/DevOps,Alerting and incident detection,0,Unknown
+K54,7. Cloud/DevOps,SRE reliability objectives,0,Unknown
+K55,7. Cloud/DevOps,Incident management and on-call,0,Unknown
+K56,7. Cloud/DevOps,Backup and disaster recovery,0,Unknown
+K57,7. Cloud/DevOps,Load testing and benchmarking,0,Unknown
+K58,7. Cloud/DevOps,Production performance engineering,0,Unknown
+K59,7. Cloud/DevOps,Cloud cost optimization / FinOps,0,Unknown
+K60,7. Cloud/DevOps,Cloud operational security,0,Unknown
+SEC01,8. Security,Security fundamentals,0,Unknown
+SEC02,8. Security,Threat modeling,0,Unknown
+SEC03,8. Security,Security controls and risk,0,Unknown
+SEC04,8. Security,Cryptography fundamentals,0,Unknown
+SEC05,8. Security,Hashing and digital signatures,0,Unknown
+SEC06,8. Security,PKI and certificate security,0,Unknown
+SEC07,8. Security,Network security,0,Unknown
+SEC08,8. Security,Zero Trust architecture,0,Unknown
+SEC09,8. Security,Vulnerability and patch management,0,Unknown
+SEC10,8. Security,Authentication vs authorization,0,Unknown
+SEC11,8. Security,Password security,0,Unknown
+SEC12,8. Security,Session management,0,Unknown
+SEC13,8. Security,JWT,0,Unknown
+SEC14,8. Security,OAuth 2.0,0,Unknown
+SEC15,8. Security,OpenID Connect (OIDC),0,Unknown
+SEC16,8. Security,SAML and enterprise SSO,0,Unknown
+SEC17,8. Security,MFA and passkeys,0,Unknown
+SEC18,8. Security,"RBAC, ABAC and ReBAC",0,Unknown
+SEC19,8. Security,IAM and least privilege,0,Unknown
+SEC20,8. Security,Machine and workload identities,0,Unknown
+SEC21,8. Security,Identity lifecycle and privileged access,0,Unknown
+SEC22,8. Security,OWASP Top 10,0,Unknown
+SEC23,8. Security,Input validation and output encoding,0,Unknown
+SEC24,8. Security,Injection vulnerabilities,0,Unknown
+SEC25,8. Security,Cross-site scripting (XSS),0,Unknown
+SEC26,8. Security,Cross-site request forgery (CSRF),0,Unknown
+SEC27,8. Security,Server-side request forgery (SSRF),0,Unknown
+SEC28,8. Security,Browser security policies,0,Unknown
+SEC29,8. Security,Broken access control in APIs,0,Unknown
+SEC30,8. Security,API security controls,0,Unknown
+SEC31,8. Security,Secure data handling,0,Unknown
+SEC32,8. Security,Secrets management,0,Unknown
+SEC33,8. Security,Secure uploads and security testing,0,Unknown
+SEC34,8. Security,Cloud shared-responsibility model,0,Unknown
+SEC35,8. Security,Cloud network isolation,0,Unknown
+SEC36,8. Security,Cloud encryption and key management,0,Unknown
+SEC37,8. Security,WAF and DDoS protection,0,Unknown
+SEC38,8. Security,Container and Kubernetes security,0,Unknown
+SEC39,8. Security,Secure CI/CD pipelines,0,Unknown
+SEC40,8. Security,Software supply-chain security,0,Unknown
+SEC41,8. Security,Security scanning,0,Unknown
+SEC42,8. Security,Security logging and detection,0,Unknown
+SEC43,8. Security,Security incident response,0,Unknown
+SEC44,8. Security,Data classification,0,Unknown
+SEC45,8. Security,Personal and sensitive data,0,Unknown
+SEC46,8. Security,Data minimization and retention,0,Unknown
+SEC47,8. Security,Consent and data-subject rights,0,Unknown
+SEC48,8. Security,GDPR,0,Unknown
+SEC49,8. Security,India Digital Personal Data Protection framework,0,Unknown
+SEC50,8. Security,SOC 2,0,Unknown
+SEC51,8. Security,ISO/IEC 27001,0,Unknown
+SEC52,8. Security,Industry compliance and vendor risk,0,Unknown
+SEC53,8. Security,AI threat modeling,0,Unknown
+SEC54,8. Security,Prompt injection and jailbreaks,0,Unknown
+SEC55,8. Security,Agent tool-use security,0,Unknown
+SEC56,8. Security,RAG authorization and data isolation,0,Unknown
+SEC57,8. Security,Sensitive-data leakage and DLP,0,Unknown
+SEC58,8. Security,LLM guardrails and safety filters,0,Unknown
+SEC59,8. Security,AI security evaluations and red teaming,0,Unknown
+SEC60,8. Security,Model and inference security,0,Unknown
+M01,9. Math/ML,"Vectors, matrices and tensors",3,Independent
+M02,9. Math/ML,Vector and matrix operations,3,Independent
+M03,9. Math/ML,Dot products and cosine similarity,3,Independent
+M04,9. Math/ML,Norms and distances,2,Basic
+M05,9. Math/ML,"Eigenvalues, eigenvectors and SVD",2,Basic
+M06,9. Math/ML,Derivatives and partial derivatives,2,Basic
+M07,9. Math/ML,Chain rule and backpropagation mathematics,2,Basic
+M08,9. Math/ML,Multivariable calculus,2,Basic
+M09,9. Math/ML,Gradient descent,1,Recognition
+M10,9. Math/ML,Optimization algorithms,0,Unknown
+M11,9. Math/ML,Convexity and optimization theory,0,Unknown
+M12,9. Math/ML,Numerical computing and stability,0,Unknown
+M13,9. Math/ML,Descriptive statistics,2,Basic
+M14,9. Math/ML,Probability fundamentals,2,Basic
+M15,9. Math/ML,Conditional probability and Bayes' theorem,2,Basic
+M16,9. Math/ML,Random variables and distributions,1,Recognition
+M17,9. Math/ML,Expectation and variance,1,Recognition
+M18,9. Math/ML,Common probability distributions,1,Recognition
+M19,9. Math/ML,Sampling and selection bias,1,Recognition
+M20,9. Math/ML,Central Limit Theorem,0,Unknown
+M21,9. Math/ML,Confidence intervals,1,Recognition
+M22,9. Math/ML,Hypothesis testing and p-values,1,Recognition
+M23,9. Math/ML,Correlation and causation,1,Recognition
+M24,9. Math/ML,Statistical power and sample size,1,Recognition
+M25,9. Math/ML,Types of machine learning,3,Independent
+M26,9. Math/ML,End-to-end ML workflow,2,Basic
+M27,9. Math/ML,Data cleaning and preprocessing,1,Recognition
+M28,9. Math/ML,Feature encoding and scaling,1,Recognition
+M29,9. Math/ML,"Train, validation and test splits",2,Basic
+M30,9. Math/ML,Cross-validation,1,Recognition
+M31,9. Math/ML,Overfitting and underfitting,1,Recognition
+M32,9. Math/ML,Bias–variance trade-off,1,Recognition
+M33,9. Math/ML,Regularization,1,Recognition
+M34,9. Math/ML,Loss functions,2,Basic
+M35,9. Math/ML,Data leakage,1,Recognition
+M36,9. Math/ML,Class imbalance,1,Recognition
+M37,9. Math/ML,Linear regression,2,Basic
+M38,9. Math/ML,Logistic regression,2,Basic
+M39,9. Math/ML,Decision trees,1,Recognition
+M40,9. Math/ML,Random forests,1,Recognition
+M41,9. Math/ML,Gradient boosting,1,Recognition
+M42,9. Math/ML,Support Vector Machines,1,Recognition
+M43,9. Math/ML,K-nearest neighbors,1,Recognition
+M44,9. Math/ML,Naive Bayes,1,Recognition
+M45,9. Math/ML,K-means clustering,1,Recognition
+M46,9. Math/ML,Density-based clustering,0,Unknown
+M47,9. Math/ML,Principal Component Analysis,1,Recognition
+M48,9. Math/ML,Anomaly detection,1,Recognition
+M49,9. Math/ML,Regression metrics,2,Basic
+M50,9. Math/ML,Classification metrics,2,Basic
+M51,9. Math/ML,Classification thresholds,1,Recognition
+M52,9. Math/ML,"ROC, PR curves and AUC",1,Recognition
+M53,9. Math/ML,Hyperparameter tuning,0,Unknown
+M54,9. Math/ML,Feature engineering and selection,1,Recognition
+M55,9. Math/ML,Model interpretability,1,Recognition
+M56,9. Math/ML,Probability calibration,0,Unknown
+M57,9. Math/ML,A/B testing and experimental design,0,Unknown
+M58,9. Math/ML,Fairness and responsible ML,0,Unknown
+M59,9. Math/ML,ML deployment and monitoring basics,0,Unknown
+M60,9. Math/ML,ML debugging and reproducibility,0,Unknown
+DL01,10. Deep Learning,Neural network fundamentals,2,Basic
+DL02,10. Deep Learning,Perceptrons and network layers,2,Basic
+DL03,10. Deep Learning,Activation functions,2,Basic
+DL04,10. Deep Learning,Forward propagation,2,Basic
+DL05,10. Deep Learning,Deep learning loss functions,2,Basic
+DL06,10. Deep Learning,Backpropagation,2,Basic
+DL07,10. Deep Learning,Weight initialization,0,Unknown
+DL08,10. Deep Learning,Learning rates and schedules,0,Unknown
+DL09,10. Deep Learning,Regularization,1,Recognition
+DL10,10. Deep Learning,Normalization layers,0,Unknown
+DL11,10. Deep Learning,Dropout,0,Unknown
+DL12,10. Deep Learning,Vanishing/exploding gradients,1,Recognition
+DL13,10. Deep Learning,Optimization algorithms,1,Recognition
+DL14,10. Deep Learning,Training curves and diagnostics,1,Recognition
+DL15,10. Deep Learning,Multilayer perceptrons (MLPs),1,Recognition
+DL16,10. Deep Learning,Convolutional neural networks,1,Recognition
+DL17,10. Deep Learning,Recurrent neural networks,0,Unknown
+DL18,10. Deep Learning,LSTM and GRU,0,Unknown
+DL19,10. Deep Learning,Autoencoders and VAEs,0,Unknown
+DL20,10. Deep Learning,Generative adversarial networks,0,Unknown
+DL21,10. Deep Learning,Diffusion models,0,Unknown
+DL22,10. Deep Learning,Transfer learning,0,Unknown
+DL23,10. Deep Learning,Embedding layers,0,Unknown
+DL24,10. Deep Learning,Contrastive learning,0,Unknown
+DL25,10. Deep Learning,Multimodal neural architectures,0,Unknown
+DL26,10. Deep Learning,Architecture selection,0,Unknown
+DL27,10. Deep Learning,Tokenization,0,Unknown
+DL28,10. Deep Learning,Positional information,0,Unknown
+DL29,10. Deep Learning,Self-attention mathematics,0,Unknown
+DL30,10. Deep Learning,Multi-head attention,0,Unknown
+DL31,10. Deep Learning,Transformer architecture,1,Recognition
+DL32,10. Deep Learning,Attention masks,0,Unknown
+DL33,10. Deep Learning,Residual connections and normalization,0,Unknown
+DL34,10. Deep Learning,Autoregressive language modeling,0,Unknown
+DL35,10. Deep Learning,Cross-attention,0,Unknown
+DL36,10. Deep Learning,KV caching,0,Unknown
+DL37,10. Deep Learning,Decoding algorithms,0,Unknown
+DL38,10. Deep Learning,Context length and attention complexity,0,Unknown
+DL39,10. Deep Learning,Model scaling laws,0,Unknown
+DL40,10. Deep Learning,Mixture-of-experts (MoE),0,Unknown
+DL41,10. Deep Learning,Transformer variants,0,Unknown
+DL42,10. Deep Learning,PyTorch tensors and autograd,0,Unknown
+DL43,10. Deep Learning,PyTorch Dataset and DataLoader,0,Unknown
+DL44,10. Deep Learning,PyTorch models and training loops,0,Unknown
+DL45,10. Deep Learning,PyTorch optimization tools,0,Unknown
+DL46,10. Deep Learning,GPU computing and CUDA fundamentals,0,Unknown
+DL47,10. Deep Learning,Mixed-precision training,0,Unknown
+DL48,10. Deep Learning,Model saving and checkpoints,0,Unknown
+DL49,10. Deep Learning,Hugging Face ecosystem,0,Unknown
+DL50,10. Deep Learning,JAX fundamentals,0,Unknown
+DL51,10. Deep Learning,JAX training ecosystem,0,Unknown
+DL52,10. Deep Learning,TensorFlow and Keras,0,Unknown
+DL53,10. Deep Learning,Training performance profiling,0,Unknown
+DL54,10. Deep Learning,Experiment reproducibility,0,Unknown
+DL55,10. Deep Learning,Training-data preparation,0,Unknown
+DL56,10. Deep Learning,Self-supervised pretraining,0,Unknown
+DL57,10. Deep Learning,Continued pretraining (CPT),0,Unknown
+DL58,10. Deep Learning,Supervised fine-tuning (SFT),0,Unknown
+DL59,10. Deep Learning,Parameter-efficient fine-tuning,0,Unknown
+DL60,10. Deep Learning,Preference and alignment training,0,Unknown
+DL61,10. Deep Learning,Distillation and quantization,0,Unknown
+DL62,10. Deep Learning,Language-model loss and perplexity,0,Unknown
+DL63,10. Deep Learning,Training-compute estimation,0,Unknown
+DL64,10. Deep Learning,Gradient accumulation and checkpointing,0,Unknown
+DL65,10. Deep Learning,Distributed data-parallel training,0,Unknown
+DL66,10. Deep Learning,"Model, tensor and pipeline parallelism",0,Unknown
+DL67,10. Deep Learning,Training infrastructure and recovery,0,Unknown
+DL68,10. Deep Learning,LLM benchmarking and contamination,0,Unknown
+DL69,10. Deep Learning,Catastrophic forgetting,0,Unknown
+DL70,10. Deep Learning,Post-training safety and alignment,0,Unknown
+DL71,10. Deep Learning,Expanding a tokenizer vocabulary,0,Unknown
+DL72,10. Deep Learning,Code-mixed and multilingual text,0,Unknown
+DL73,10. Deep Learning,Indic language data quality,0,Unknown
+DL74,10. Deep Learning,Automatic speech recognition (ASR),0,Unknown
+DL75,10. Deep Learning,Word and character error rates,0,Unknown
+DL76,10. Deep Learning,Speech-model training,0,Unknown
+DL77,10. Deep Learning,Multimodal speech-language models,0,Unknown
+DL78,10. Deep Learning,Repeated or overlapping training data,0,Unknown
+DL79,10. Deep Learning,Loss spikes during continued training,0,Unknown
+DL80,10. Deep Learning,MoE compute and memory accounting,0,Unknown
+DL81,10. Deep Learning,Multilingual model evaluation,0,Unknown
+DL82,10. Deep Learning,Diagnosing failed training runs,0,Unknown
+GA01,11. GenAI/RAG/Agents,GenAI application fundamentals,0,Unknown
+GA02,11. GenAI/RAG/Agents,LLM APIs and SDKs,0,Unknown
+GA03,11. GenAI/RAG/Agents,Model selection,0,Unknown
+GA04,11. GenAI/RAG/Agents,Tokens and API pricing,0,Unknown
+GA05,11. GenAI/RAG/Agents,Context windows,0,Unknown
+GA06,11. GenAI/RAG/Agents,Instruction hierarchy,0,Unknown
+GA07,11. GenAI/RAG/Agents,Prompt engineering,0,Unknown
+GA08,11. GenAI/RAG/Agents,Few-shot prompting,0,Unknown
+GA09,11. GenAI/RAG/Agents,Prompt templates and versioning,0,Unknown
+GA10,11. GenAI/RAG/Agents,Context engineering,0,Unknown
+GA11,11. GenAI/RAG/Agents,Structured outputs,0,Unknown
+GA12,11. GenAI/RAG/Agents,Function calling fundamentals,0,Unknown
+GA13,11. GenAI/RAG/Agents,Streaming responses,0,Unknown
+GA14,11. GenAI/RAG/Agents,Multimodal LLM APIs,0,Unknown
+GA15,11. GenAI/RAG/Agents,Embeddings API integration,0,Unknown
+GA16,11. GenAI/RAG/Agents,Open-weight and local LLMs,0,Unknown
+GA17,11. GenAI/RAG/Agents,Information retrieval fundamentals,0,Unknown
+GA18,11. GenAI/RAG/Agents,Semantic search and embeddings,0,Unknown
+GA19,11. GenAI/RAG/Agents,Document chunking,0,Unknown
+GA20,11. GenAI/RAG/Agents,Embedding model selection,0,Unknown
+GA21,11. GenAI/RAG/Agents,Vector databases,0,Unknown
+GA22,11. GenAI/RAG/Agents,Approximate nearest-neighbor search,0,Unknown
+GA23,11. GenAI/RAG/Agents,Metadata filtering,0,Unknown
+GA24,11. GenAI/RAG/Agents,Document parsing and ingestion,0,Unknown
+GA25,11. GenAI/RAG/Agents,RAG ingestion pipelines,0,Unknown
+GA26,11. GenAI/RAG/Agents,Hybrid search,0,Unknown
+GA27,11. GenAI/RAG/Agents,Reranking,0,Unknown
+GA28,11. GenAI/RAG/Agents,Query rewriting and expansion,0,Unknown
+GA29,11. GenAI/RAG/Agents,Multi-query retrieval,0,Unknown
+GA30,11. GenAI/RAG/Agents,Retrieval-quality debugging,0,Unknown
+GA31,11. GenAI/RAG/Agents,Grounded generation,0,Unknown
+GA32,11. GenAI/RAG/Agents,Citations and source attribution,0,Unknown
+GA33,11. GenAI/RAG/Agents,Long context versus RAG,0,Unknown
+GA34,11. GenAI/RAG/Agents,RAG access control,0,Unknown
+GA35,11. GenAI/RAG/Agents,Index freshness and synchronization,0,Unknown
+GA36,11. GenAI/RAG/Agents,Structured-data retrieval and Text-to-SQL,0,Unknown
+GA37,11. GenAI/RAG/Agents,Agent tool schemas,0,Unknown
+GA38,11. GenAI/RAG/Agents,Tool execution and result handling,0,Unknown
+GA39,11. GenAI/RAG/Agents,Agent control loops,0,Unknown
+GA40,11. GenAI/RAG/Agents,ReAct agents,0,Unknown
+GA41,11. GenAI/RAG/Agents,Planner–executor architectures,0,Unknown
+GA42,11. GenAI/RAG/Agents,Agent versus deterministic workflow,0,Unknown
+GA43,11. GenAI/RAG/Agents,Agent state and checkpoints,0,Unknown
+GA44,11. GenAI/RAG/Agents,Short-term agent memory,0,Unknown
+GA45,11. GenAI/RAG/Agents,Long-term agent memory,0,Unknown
+GA46,11. GenAI/RAG/Agents,Multi-agent architectures,0,Unknown
+GA47,11. GenAI/RAG/Agents,Agent routing and orchestration,0,Unknown
+GA48,11. GenAI/RAG/Agents,Model Context Protocol (MCP) fundamentals,0,Unknown
+GA49,11. GenAI/RAG/Agents,MCP server and client implementation,0,Unknown
+GA50,11. GenAI/RAG/Agents,Agent-to-agent communication,0,Unknown
+GA51,11. GenAI/RAG/Agents,Enterprise agent integrations,0,Unknown
+GA52,11. GenAI/RAG/Agents,Human-in-the-loop workflows,0,Unknown
+GA53,11. GenAI/RAG/Agents,Long-running agent tasks,0,Unknown
+GA54,11. GenAI/RAG/Agents,Agent failure recovery,0,Unknown
+GA55,11. GenAI/RAG/Agents,Agent budgets and stopping conditions,0,Unknown
+GA56,11. GenAI/RAG/Agents,Secure agent execution,0,Unknown
+GA57,11. GenAI/RAG/Agents,LLM evaluation fundamentals,0,Unknown
+GA58,11. GenAI/RAG/Agents,Evaluation datasets,0,Unknown
+GA59,11. GenAI/RAG/Agents,Golden datasets and reference answers,0,Unknown
+GA60,11. GenAI/RAG/Agents,Retrieval precision and recall,0,Unknown
+GA61,11. GenAI/RAG/Agents,Ranking metrics,0,Unknown
+GA62,11. GenAI/RAG/Agents,Faithfulness and groundedness,0,Unknown
+GA63,11. GenAI/RAG/Agents,Answer correctness and relevance,0,Unknown
+GA64,11. GenAI/RAG/Agents,Agent task-success evaluation,0,Unknown
+GA65,11. GenAI/RAG/Agents,Tool-use and trajectory evaluation,0,Unknown
+GA66,11. GenAI/RAG/Agents,LLM-as-a-judge,0,Unknown
+GA67,11. GenAI/RAG/Agents,Human evaluation,0,Unknown
+GA68,11. GenAI/RAG/Agents,Evaluation rubrics,0,Unknown
+GA69,11. GenAI/RAG/Agents,Online AI experiments,0,Unknown
+GA70,11. GenAI/RAG/Agents,Hallucination and failure analysis,0,Unknown
+GA71,11. GenAI/RAG/Agents,Adversarial AI testing,0,Unknown
+GA72,11. GenAI/RAG/Agents,AI regression testing,0,Unknown
+GA73,11. GenAI/RAG/Agents,LLM tracing and observability,0,Unknown
+GA74,11. GenAI/RAG/Agents,LLM latency optimization,0,Unknown
+GA75,11. GenAI/RAG/Agents,LLM cost optimization,0,Unknown
+GA76,11. GenAI/RAG/Agents,AI guardrails and reliability,0,Unknown
+DE01,12. Data/MLOps,Data engineering fundamentals,0,Unknown
+DE02,12. Data/MLOps,ETL and ELT,0,Unknown
+DE03,12. Data/MLOps,Analytical SQL,0,Unknown
+DE04,12. Data/MLOps,Data warehouses,0,Unknown
+DE05,12. Data/MLOps,OLTP versus OLAP,0,Unknown
+DE06,12. Data/MLOps,Dimensional data modeling,0,Unknown
+DE07,12. Data/MLOps,Columnar and serialized formats,0,Unknown
+DE08,12. Data/MLOps,Data lakes and lakehouses,0,Unknown
+DE09,12. Data/MLOps,Data partitioning and clustering,0,Unknown
+DE10,12. Data/MLOps,Data workflow orchestration,0,Unknown
+DE11,12. Data/MLOps,Incremental processing and CDC,0,Unknown
+DE12,12. Data/MLOps,Data quality engineering,0,Unknown
+DE13,12. Data/MLOps,Schema evolution,0,Unknown
+DE14,12. Data/MLOps,Data catalogs and lineage,0,Unknown
+DE15,12. Data/MLOps,Data governance,0,Unknown
+DE16,12. Data/MLOps,Apache Spark fundamentals,0,Unknown
+DE17,12. Data/MLOps,PySpark,0,Unknown
+DE18,12. Data/MLOps,Apache Kafka,0,Unknown
+DE19,12. Data/MLOps,Batch versus streaming pipelines,0,Unknown
+DE20,12. Data/MLOps,Stream-processing frameworks,0,Unknown
+DE21,12. Data/MLOps,Event-time processing,0,Unknown
+DE22,12. Data/MLOps,API and database ingestion,0,Unknown
+DE23,12. Data/MLOps,Enterprise connectors,0,Unknown
+DE24,12. Data/MLOps,Scaling data pipelines,0,Unknown
+DE25,12. Data/MLOps,Pipeline resilience,0,Unknown
+DE26,12. Data/MLOps,Secure data movement,0,Unknown
+DE27,12. Data/MLOps,Data pipeline cost optimization,0,Unknown
+DE28,12. Data/MLOps,ML pipeline orchestration,0,Unknown
+DE29,12. Data/MLOps,ML artifact management,0,Unknown
+DE30,12. Data/MLOps,Model registries,0,Unknown
+DE31,12. Data/MLOps,Feature stores,0,Unknown
+DE32,12. Data/MLOps,Training and inference pipelines,0,Unknown
+DE33,12. Data/MLOps,Batch and online inference,0,Unknown
+DE34,12. Data/MLOps,Training–serving skew,0,Unknown
+DE35,12. Data/MLOps,Data and model drift,0,Unknown
+DE36,12. Data/MLOps,Production model monitoring,0,Unknown
+DE37,12. Data/MLOps,Experiment tracking,0,Unknown
+DE38,12. Data/MLOps,Model versioning and rollback,0,Unknown
+DE39,12. Data/MLOps,Reproducible ML workflows,0,Unknown
+DE40,12. Data/MLOps,Retraining strategies,0,Unknown
+DE41,12. Data/MLOps,ML deployment strategies,0,Unknown
+DE42,12. Data/MLOps,Managed LLM deployment,0,Unknown
+DE43,12. Data/MLOps,Self-hosted model deployment,0,Unknown
+DE44,12. Data/MLOps,LLM serving engines,0,Unknown
+DE45,12. Data/MLOps,Inference optimization,0,Unknown
+DE46,12. Data/MLOps,Inference quantization,0,Unknown
+DE47,12. Data/MLOps,GPU inference capacity,0,Unknown
+DE48,12. Data/MLOps,Model gateways and routing,0,Unknown
+DE49,12. Data/MLOps,Prompt and tool versioning,0,Unknown
+DE50,12. Data/MLOps,LLM observability platforms,0,Unknown
+DE51,12. Data/MLOps,Evaluation infrastructure,0,Unknown
+DE52,12. Data/MLOps,Automated AI release gates,0,Unknown
+DE53,12. Data/MLOps,Agent operations,0,Unknown
+DE54,12. Data/MLOps,AI cost management,0,Unknown
+DE55,12. Data/MLOps,Runtime safeguards,0,Unknown
+DE56,12. Data/MLOps,Production AI system architecture,0,Unknown
+DE57,12. Data/MLOps,Enterprise application integration,0,Unknown
+DE58,12. Data/MLOps,AI data privacy and security,0,Unknown
+DE59,12. Data/MLOps,Multi-tenant AI applications,0,Unknown
+DE60,12. Data/MLOps,AI latency and capacity engineering,0,Unknown
+DE61,12. Data/MLOps,AI resilience and fault recovery,0,Unknown
+DE62,12. Data/MLOps,Human approval and escalation,0,Unknown
+DE63,12. Data/MLOps,Business-aligned AI evaluation,0,Unknown
+DE64,12. Data/MLOps,AI production runbooks,0,Unknown
+DE65,12. Data/MLOps,AI operational and business KPIs,0,Unknown
+FD01,13. FDE/Leadership,Stakeholder identification,2,Basic
+FD02,13. FDE/Leadership,Customer discovery interviews,2,Basic
+FD03,13. FDE/Leadership,Existing workflow analysis,2,Basic
+FD04,13. FDE/Leadership,Problem framing,2,Basic
+FD05,13. FDE/Leadership,AI versus non-AI solution judgment,2,Basic
+FD06,13. FDE/Leadership,Data readiness assessment,1,Recognition
+FD07,13. FDE/Leadership,Requirements elicitation,2,Basic
+FD08,13. FDE/Leadership,Non-functional requirement discovery,2,Basic
+FD09,13. FDE/Leadership,MVP and scope definition,2,Basic
+FD10,13. FDE/Leadership,Success criteria and acceptance metrics,2,Basic
+FD11,13. FDE/Leadership,Solution architecture discovery,2,Basic
+FD12,13. FDE/Leadership,Build versus buy decisions,1,Recognition
+FD13,13. FDE/Leadership,Architecture diagrams and design,2,Basic
+FD14,13. FDE/Leadership,AI architecture and model selection,2,Basic
+FD15,13. FDE/Leadership,Enterprise system integration,0,Unknown
+FD16,13. FDE/Leadership,Enterprise API integration,1,Recognition
+FD17,13. FDE/Leadership,Enterprise identity integration,2,Basic
+FD18,13. FDE/Leadership,Customer data-flow design,1,Recognition
+FD19,13. FDE/Leadership,Enterprise security and governance,1,Recognition
+FD20,13. FDE/Leadership,Architecture trade-off analysis,1,Recognition
+FD21,13. FDE/Leadership,Proof of concept and prototyping,1,Recognition
+FD22,13. FDE/Leadership,Technical feasibility and risk assessment,1,Recognition
+FD23,13. FDE/Leadership,Technical delivery planning,2,Basic
+FD24,13. FDE/Leadership,Iterative customer development,2,Basic
+FD25,13. FDE/Leadership,Prototype-to-production transition,2,Basic
+FD26,13. FDE/Leadership,End-to-end engineering ownership,4,Advanced
+FD27,13. FDE/Leadership,Customer-environment deployment,2,Basic
+FD28,13. FDE/Leadership,Acceptance testing and evaluations,2,Basic
+FD29,13. FDE/Leadership,Production debugging with customers,2,Basic
+FD30,13. FDE/Leadership,Operational monitoring and troubleshooting,2,Basic
+FD31,13. FDE/Leadership,Incident response and escalation,2,Basic
+FD32,13. FDE/Leadership,Production rollout and adoption,2,Basic
+FD33,13. FDE/Leadership,Documentation and operational handover,3,Independent
+FD34,13. FDE/Leadership,Post-deployment improvement,2,Basic
+FD35,13. FDE/Leadership,Technical discovery workshops,4,Advanced
+FD36,13. FDE/Leadership,Architecture whiteboarding,3,Independent
+FD37,13. FDE/Leadership,Technical demos,3,Independent
+FD38,13. FDE/Leadership,Technical writing,3,Independent
+FD39,13. FDE/Leadership,Executive storytelling,2,Basic
+FD40,13. FDE/Leadership,Audience-aware communication,2,Basic
+FD41,13. FDE/Leadership,Handling technical disagreements,2,Basic
+FD42,13. FDE/Leadership,Receiving and applying feedback,3,Independent
+FD43,13. FDE/Leadership,Stakeholder expectation management,2,Basic
+FD44,13. FDE/Leadership,Cross-cultural and remote collaboration,4,Advanced
+FD45,13. FDE/Leadership,Engineering estimation,2,Basic
+FD46,13. FDE/Leadership,Solution cost estimation,1,Recognition
+FD47,13. FDE/Leadership,Business value and ROI,1,Recognition
+FD48,13. FDE/Leadership,Prioritization frameworks,2,Basic
+FD49,13. FDE/Leadership,Risk and dependency management,1,Recognition
+FD50,13. FDE/Leadership,Technical roadmap creation,2,Basic
+FD51,13. FDE/Leadership,Change management and user adoption,2,Basic
+FD52,13. FDE/Leadership,Commercial and procurement awareness,1,Recognition
+FD53,13. FDE/Leadership,Working under ambiguity,4,Advanced
+FD54,13. FDE/Leadership,Accountability and ownership,4,Advanced
+FD55,13. FDE/Leadership,Cross-functional teamwork,4,Advanced
+FD56,13. FDE/Leadership,Mentoring and knowledge sharing,5,Deep mastery
+FD57,13. FDE/Leadership,Code reviews and technical reviews,5,Deep mastery
+FD58,13. FDE/Leadership,Influence without authority,4,Advanced
+FD59,13. FDE/Leadership,Decision-making under constraints,4,Advanced
+FD60,13. FDE/Leadership,Behavioral interview storytelling,3,Independent
+IR01,14. Interview/Research/GSoC,Independent coding problem solving,2,Basic
+IR02,14. Interview/Research/GSoC,Problem clarification,2,Basic
+IR03,14. Interview/Research/GSoC,Brute-force to optimal reasoning,1,Recognition
+IR04,14. Interview/Research/GSoC,Complexity explanation,1,Recognition
+IR05,14. Interview/Research/GSoC,Algorithm pattern recognition,1,Recognition
+IR06,14. Interview/Research/GSoC,Timed coding execution,0,Unknown
+IR07,14. Interview/Research/GSoC,Clean interview code,2,Basic
+IR08,14. Interview/Research/GSoC,Manual testing and edge cases,2,Basic
+IR09,14. Interview/Research/GSoC,Live debugging,2,Basic
+IR10,14. Interview/Research/GSoC,Coding without autocomplete or AI,2,Basic
+IR11,14. Interview/Research/GSoC,Communicating while coding,2,Basic
+IR12,14. Interview/Research/GSoC,Mock interview performance,2,Basic
+IR13,14. Interview/Research/GSoC,System design interview structure,0,Unknown
+IR14,14. Interview/Research/GSoC,High-level design interview performance,0,Unknown
+IR15,14. Interview/Research/GSoC,Low-level design interview performance,0,Unknown
+IR16,14. Interview/Research/GSoC,Architecture capacity calculations,0,Unknown
+IR17,14. Interview/Research/GSoC,System design follow-up questions,0,Unknown
+IR18,14. Interview/Research/GSoC,Production engineering case interviews,0,Unknown
+IR19,14. Interview/Research/GSoC,GenAI architecture interviews,0,Unknown
+IR20,14. Interview/Research/GSoC,AI/ML technical questioning,0,Unknown
+IR21,14. Interview/Research/GSoC,FDE customer-discovery case interviews,0,Unknown
+IR22,14. Interview/Research/GSoC,FDE solution-prototyping exercises,0,Unknown
+IR23,14. Interview/Research/GSoC,Project deep dives,0,Unknown
+IR24,14. Interview/Research/GSoC,STAR behavioral interviews,0,Unknown
+IR25,14. Interview/Research/GSoC,Technical presentations and demos,0,Unknown
+IR26,14. Interview/Research/GSoC,Interview feedback and improvement,0,Unknown
+IR27,14. Interview/Research/GSoC,Reading research papers,3,Independent
+IR28,14. Interview/Research/GSoC,Literature review,3,Independent
+IR29,14. Interview/Research/GSoC,Understanding research codebases,1,Recognition
+IR30,14. Interview/Research/GSoC,Paper reproduction,2,Basic
+IR31,14. Interview/Research/GSoC,Research hypotheses,3,Independent
+IR32,14. Interview/Research/GSoC,Baselines and evaluation protocols,3,Independent
+IR33,14. Interview/Research/GSoC,Controlled experiments and ablations,2,Basic
+IR34,14. Interview/Research/GSoC,Experiment reproducibility,2,Basic
+IR35,14. Interview/Research/GSoC,Research results and error analysis,2,Basic
+IR36,14. Interview/Research/GSoC,Research code quality,3,Independent
+IR37,14. Interview/Research/GSoC,Scientific writing,3,Independent
+IR38,14. Interview/Research/GSoC,Research discussions and collaboration,3,Independent
+IR39,14. Interview/Research/GSoC,Open-source ecosystem,0,Unknown
+IR40,14. Interview/Research/GSoC,Finding suitable open-source projects,0,Unknown
+IR41,14. Interview/Research/GSoC,GitHub and public collaboration,1,Recognition
+IR42,14. Interview/Research/GSoC,Setting up unfamiliar repositories,2,Basic
+IR43,14. Interview/Research/GSoC,Navigating large codebases,2,Basic
+IR44,14. Interview/Research/GSoC,Reading contributor guidelines,2,Basic
+IR45,14. Interview/Research/GSoC,Reproducing existing issues,0,Unknown
+IR46,14. Interview/Research/GSoC,Making small open-source contributions,0,Unknown
+IR47,14. Interview/Research/GSoC,Adding tests to existing projects,0,Unknown
+IR48,14. Interview/Research/GSoC,Open-source technical documentation,0,Unknown
+IR49,14. Interview/Research/GSoC,Communicating with maintainers,0,Unknown
+IR50,14. Interview/Research/GSoC,Responding to PR review feedback,0,Unknown
+IR51,14. Interview/Research/GSoC,Contributing consistently,0,Unknown
+IR52,14. Interview/Research/GSoC,GSoC organization and project research,0,Unknown
+IR53,14. Interview/Research/GSoC,GSoC proposal writing,0,Unknown
+IR54,14. Interview/Research/GSoC,GSoC project scoping and estimation,0,Unknown
+IR55,14. Interview/Research/GSoC,Technical résumé and impact statements,0,Unknown
+IR56,14. Interview/Research/GSoC,Technical portfolio and GitHub presentation,0,Unknown
+IR57,14. Interview/Research/GSoC,Role and company evaluation,0,Unknown
+IR58,14. Interview/Research/GSoC,"Applications, referrals and networking",0,Unknown
+IR59,14. Interview/Research/GSoC,Cross-team technical influence,0,Unknown
+IR60,14. Interview/Research/GSoC,Compensation and offer evaluation,0,Unknown

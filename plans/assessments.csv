@@ -1,0 +1,23 @@
+course,component,kind,starts,ready,due,slot,marks,action
+LLM,Assignment 1 group preference,EC1,,2026-11-18,2026-11-19,Deadline time unconfirmed,,One group form. Confirm 1A or 1B and one use case. Save response and check Taxila mapping. https://forms.gle/HXqBpntCj6naHdKJA
+LLM,Webinar 1,Webinar,2026-11-18,,2026-11-18,Check Taxila,,Ask about GPU dtype and the benchmark cost rule. Verify exact time.
+CAI,Assignment 1,EC1,2026-11-28,2026-12-08,2026-12-11,19:00 IST,10,Check tentative LMS schedule. Group up to four. Submit via LMS.
+CAI,Quiz 1,EC1,2026-11-30,2026-12-04,2026-12-06,19:00 IST,,Complete this attempt early. Three quizzes contribute 10 marks in total; two count.
+LLM,Webinar 2,Webinar,2026-12-02,,2026-12-02,Check Taxila,,Bring the baseline and adaptation questions. Verify exact time.
+LLM,Assignment 1,EC1,,2026-12-15,2026-12-19,Deadline time unconfirmed,15,Rollout weeks 6–8. Follow Taxila mapping. Submit executed notebook and HTML plus JSONL and domain text files. Freeze a reusable copy.
+CAI,Midsem,EC2,,2026-12-19,2026-12-26,Regular EN,,Onsite Mysore. Closed book. Lectures 1–8. Confirm reporting time from admit card.
+MLSO,Midsem,EC2,,2026-12-20,2026-12-27,Regular EN,,Onsite Mysore. Closed book. Lectures 1–8. Confirm reporting time from admit card.
+LLM,Midsem,EC2,,2026-12-26,2027-01-02,Make-up FN,,Onsite Mysore. Closed book. Aim to finish a day early on 25 December to protect the regular exam weekend.
+NLP,Midsem,EC2,,2026-12-27,2027-01-03,Make-up FN,,Onsite Mysore. Closed book. Aim to finish a day or two early to protect the regular exam weekend.
+CAI,Quiz 2,EC1,2027-01-11,2027-01-15,2027-01-17,19:00 IST,,Complete the quiz early. Confirm window in LMS.
+LLM,Webinar 3,Webinar,2027-01-13,,2027-01-13,Check Taxila,,Check Assignment 2 release and confirm the group route. Verify exact time.
+CAI,Assignment 2,EC1,2027-01-16,2027-01-26,2027-01-29,19:00 IST,10,Check tentative LMS schedule. Group up to four. Submit via LMS.
+LLM,Webinar 4,Webinar,2027-01-28,,2027-01-28,Check Taxila,,Bring the Assignment 2 evaluation questions. Verify exact time.
+CAI,Quiz 3,EC1,2027-02-01,2027-02-05,2027-02-07,19:00 IST,,Complete the quiz early. Confirm window in LMS.
+LLM,Assignment 2,EC1,,2027-02-02,2027-02-06,Deadline time unconfirmed,20,Rollout weeks 10–13. Choose assigned 2A or 2B after brief release. Reuse the exact Assignment 1 corpus and instruction JSONL. No EC1 quiz.
+CAI,Comprehensive,EC3,,2027-02-27,2027-03-06,Regular EN,,Onsite Mysore. Open book. Full syllabus through lecture 16. Test navigation of permitted material.
+MLSO,Comprehensive,EC3,,2027-02-28,2027-03-07,Regular EN,,Onsite Mysore. Open book. Full syllabus through lecture 16. Test navigation of permitted material.
+LLM,Comprehensive,EC3,,2027-03-06,2027-03-13,Make-up FN,,Onsite Mysore. Open book. Aim to finish by 5 March to protect the regular exam weekend.
+NLP,Comprehensive,EC3,,2027-03-07,2027-03-14,Make-up FN,,Onsite Mysore. Open book. Aim to finish by 5 March to protect the regular exam weekend.
+NLP,EC1 announcements,Check,,,,Awaiting course notice,,Check Taxila with the next class. Add dates and marks when available.
+MLSO,EC1 announcements,Check,,,,Awaiting course notice,,Check Taxila with the next class. Add dates and marks when available.

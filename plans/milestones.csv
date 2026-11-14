@@ -1,0 +1,166 @@
+milestone_id,unit_id,scope_version,criterion
+U001-EXPLAIN,U001,v1,"Explain the purpose and trace one small example: Independent Python, packaging and pytest"
+U001-BUILD,U001,v1,Typed CLI; 5 tests; debug without AI
+U001-CHECK,U001,v1,Check normal/boundary/failure cases and a changed example. Python fluency before unfamiliar foreign repos
+U002-EXPLAIN,U002,v1,"Explain the purpose and trace one small example: NumPy, vectors, matrix calculus"
+U002-BUILD,U002,v1,Gradient finite-difference checks
+U002-CHECK,U002,v1,"Check normal/boundary/failure cases and a changed example. Needed for attention, optimization"
+U003-EXPLAIN,U003,v1,"Explain the purpose and trace one small example: Probability, estimation, Bayes, statistics"
+U003-BUILD,U003,v1,"Bayes exercise solutions, CI with simulation"
+U003-CHECK,U003,v1,Check normal/boundary/failure cases and a changed example. Do not complete full probability course
+U004-EXPLAIN,U004,v1,"Explain the purpose and trace one small example: Optimization, gradient descent, Adam"
+U004-BUILD,U004,v1,Autograd micro-engine and SGD/Adam comparisons
+U004-CHECK,U004,v1,Check normal/boundary/failure cases and a changed example. Explain every gradient
+U005-EXPLAIN,U005,v1,Explain the purpose and trace one small example: Tokenization and embeddings
+U005-BUILD,U005,v1,"Word/subword tokenizer, OOV notes, tests"
+U005-CHECK,U005,v1,Check normal/boundary/failure cases and a changed example. First 3 lecture bridge
+U006-EXPLAIN,U006,v1,"Explain the purpose and trace one small example: Self-attention, masks, encoder/decoder"
+U006-BUILD,U006,v1,Scaled dot-product attention and masks with tests
+U006-CHECK,U006,v1,Check normal/boundary/failure cases and a changed example. Manual QKV shape derivation
+U007-EXPLAIN,U007,v1,Explain the purpose and trace one small example: Pretraining / cross-entropy / data
+U007-BUILD,U007,v1,Tiny next-token training curve + seed/config
+U007-CHECK,U007,v1,Check normal/boundary/failure cases and a changed example. Avoid large-scale compute
+U008-EXPLAIN,U008,v1,"Explain the purpose and trace one small example: RoPE, RMSNorm, MoE architecture"
+U008-BUILD,U008,v1,Independent minimal component tests
+U008-CHECK,U008,v1,Check normal/boundary/failure cases and a changed example. Architecture comparison and tradeoffs
+U009-EXPLAIN,U009,v1,"Explain the purpose and trace one small example: SFT, LoRA, RLHF, DPO/GRPO"
+U009-BUILD,U009,v1,Math/intuition note; demo only if feasible
+U009-CHECK,U009,v1,Check normal/boundary/failure cases and a changed example. No rushed expensive fine-tuning
+U010-EXPLAIN,U010,v1,"Explain the purpose and trace one small example: Dialogue state, conversation design"
+U010-BUILD,U010,v1,Rule-based state machine + tests
+U010-CHECK,U010,v1,Check normal/boundary/failure cases and a changed example. State and error recovery
+U011-EXPLAIN,U011,v1,Explain the purpose and trace one small example: Sparse/dense/hybrid retrieval and fusion
+U011-BUILD,U011,v1,"BM25, dense retrieval, RRF, Recall@k"
+U011-CHECK,U011,v1,Check normal/boundary/failure cases and a changed example. Use public dataset; fair baselines
+U012-EXPLAIN,U012,v1,"Explain the purpose and trace one small example: Memory, context and tool use"
+U012-BUILD,U012,v1,Memory policy and mock tool API with failures
+U012-CHECK,U012,v1,Check normal/boundary/failure cases and a changed example. Privacy and token budget
+U013-EXPLAIN,U013,v1,Explain the purpose and trace one small example: Model and cost/latency routing
+U013-BUILD,U013,v1,Heuristic router and cost model; trace outputs
+U013-CHECK,U013,v1,"Check normal/boundary/failure cases and a changed example. Measure, do not assume"
+U014-EXPLAIN,U014,v1,Explain the purpose and trace one small example: Spelling correction and grammar
+U014-BUILD,U014,v1,Edit distance + noisy-channel baseline
+U014-CHECK,U014,v1,Check normal/boundary/failure cases and a changed example. Test errors and edge cases
+U015-EXPLAIN,U015,v1,Explain the purpose and trace one small example: RAG variants and grounded answers
+U015-BUILD,U015,v1,Traceable RAG baseline + answer evidence
+U015-CHECK,U015,v1,Check normal/boundary/failure cases and a changed example. Measure retrieval separate from generation
+U016-EXPLAIN,U016,v1,Explain the purpose and trace one small example: Indic multilingual MT and evaluation
+U016-BUILD,U016,v1,"Dataset/metric exploration, controlled baseline"
+U016-CHECK,U016,v1,Check normal/boundary/failure cases and a changed example. Potential dissertation direction
+U017-EXPLAIN,U017,v1,"Explain the purpose and trace one small example: Time/space analysis, Amdahl's law"
+U017-BUILD,U017,v1,Amdahl calculator + complexity benchmarks
+U017-CHECK,U017,v1,Check normal/boundary/failure cases and a changed example. Separate theoretical and measured speedups
+U018-EXPLAIN,U018,v1,"Explain the purpose and trace one small example: Parallelization, cache and memory"
+U018-BUILD,U018,v1,CPU workload performance comparison
+U018-CHECK,U018,v1,Check normal/boundary/failure cases and a changed example. Laptop first; no CUDA assumption
+U019-EXPLAIN,U019,v1,"Explain the purpose and trace one small example: GPU/TPU, serving, quantization"
+U019-BUILD,U019,v1,"Reading notes, measured CPU subset"
+U019-CHECK,U019,v1,Check normal/boundary/failure cases and a changed example. Heavy work Colab/Kaggle if permitted
+U020-EXPLAIN,U020,v1,"Explain the purpose and trace one small example: Git, PR workflow and review"
+U020-BUILD,U020,v1,"Fork, branch, baseline tests, clear PR description"
+U020-CHECK,U020,v1,Check normal/boundary/failure cases and a changed example. Public contribution evidence belongs upstream
+U021-EXPLAIN,U021,v1,Explain the purpose and trace one small example: Prompt versioning / prompt tests
+U021-BUILD,U021,v1,10-case prompt regression dataset
+U021-CHECK,U021,v1,"Check normal/boundary/failure cases and a changed example. Prompt is code, preserve versions"
+U022-EXPLAIN,U022,v1,Explain the purpose and trace one small example: Context engineering / memory
+U022-BUILD,U022,v1,Token budget and compaction tradeoff tests
+U022-CHECK,U022,v1,Check normal/boundary/failure cases and a changed example. Be cautious with private data
+U023-EXPLAIN,U023,v1,Explain the purpose and trace one small example: Evals / tracing / reliability
+U023-BUILD,U023,v1,"Metrics dashboard, structured trace logs"
+U023-CHECK,U023,v1,Check normal/boundary/failure cases and a changed example. Only one observability stack at first
+U024-EXPLAIN,U024,v1,"Explain the purpose and trace one small example: Agent harness, tool safety, retries"
+U024-BUILD,U024,v1,"Safe tool loop with timeouts, permissions"
+U024-CHECK,U024,v1,Check normal/boundary/failure cases and a changed example. Test failure modes before autonomy
+U025-EXPLAIN,U025,v1,Explain the purpose and trace one small example: DSA and algorithmic problem solving
+U025-BUILD,U025,v1,Two timed problems/week independent
+U025-CHECK,U025,v1,Check normal/boundary/failure cases and a changed example. Preserve 2h after sprint
+U026-EXPLAIN,U026,v1,Explain the purpose and trace one small example: Distributed systems/system design
+U026-BUILD,U026,v1,"1 short case/week, design diagram and tradeoffs"
+U026-CHECK,U026,v1,Check normal/boundary/failure cases and a changed example. Use existing study hour; no additive overload
+U027-EXPLAIN,U027,v1,Explain the purpose and trace one small example: Literature review + hypothesis design
+U027-BUILD,U027,v1,"Gap matrix, falsifiable claim, baselines"
+U027-CHECK,U027,v1,"Check normal/boundary/failure cases and a changed example. 10 encounters/week, 1 deep paper"
+U028-EXPLAIN,U028,v1,Explain the purpose and trace one small example: Research methodology and reproducibility
+U028-BUILD,U028,v1,"Seeds, controls, ablations, costs, run logs"
+U028-CHECK,U028,v1,Check normal/boundary/failure cases and a changed example. No unsupported novelty claims
+U029-EXPLAIN,U029,v1,Explain the purpose and trace one small example: Dissertation choice
+U029-BUILD,U029,v1,Question + prior work + benchmarks + feasibility
+U029-CHECK,U029,v1,Check normal/boundary/failure cases and a changed example. Advisor approval and official BITS requirements
+U030-EXPLAIN,U030,v1,Explain the purpose and trace one small example: Baseline validation and original ideas
+U030-BUILD,U030,v1,Ablations and comparisons with uncertainty
+U030-CHECK,U030,v1,"Check normal/boundary/failure cases and a changed example. Goal, not guaranteed novelty"
+U031-EXPLAIN,U031,v1,Explain the purpose and trace one small example: Eligibility and program-specific AI policy
+U031-BUILD,U031,v1,Eligibility checklist + employer policy notes
+U031-CHECK,U031,v1,Check normal/boundary/failure cases and a changed example. 2027 dates not yet confirmed
+U032-EXPLAIN,U032,v1,Explain the purpose and trace one small example: Find compatible projects and read foreign code
+U032-BUILD,U032,v1,5 candidate orgs; 2 repo setup reproductions
+U032-CHECK,U032,v1,Check normal/boundary/failure cases and a changed example. Only candidate 2027 organizations
+U033-EXPLAIN,U033,v1,Explain the purpose and trace one small example: First responsible public contributions
+U033-BUILD,U033,v1,Small test/docs/bug PRs; review replies
+U033-CHECK,U033,v1,Check normal/boundary/failure cases and a changed example. Do not chase merged-count artificially
+U034-EXPLAIN,U034,v1,Explain the purpose and trace one small example: Mentor interaction + proposal
+U034-BUILD,U034,v1,"Community-specific, original proposal; work plan"
+U034-CHECK,U034,v1,Check normal/boundary/failure cases and a changed example. Never copy archive / AI text against rules
+U035-EXPLAIN,U035,v1,Explain the purpose and trace one small example: Accepted project delivery
+U035-BUILD,U035,v1,"Design doc, milestones, weekly syncs, tests"
+U035-CHECK,U035,v1,Check normal/boundary/failure cases and a changed example. Protect paid job and academic obligations
+F001-EXPLAIN,F001,v1,Explain the purpose and trace one small example: Environment and first test
+F001-BUILD,F001,v1,A small Python function and one normal/failing test; record environment and explain the assertion.
+F001-CHECK,F001,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+F002-EXPLAIN,F002,v1,"Explain the purpose and trace one small example: Python functions, collections and errors"
+F002-BUILD,F002,v1,"Write and explain a function, handle mismatched inputs, and test a changed requirement."
+F002-CHECK,F002,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+F003-EXPLAIN,F003,v1,"Explain the purpose and trace one small example: NumPy vectors, axes and broadcasting"
+F003-BUILD,F003,v1,"Compare a loop dot product with NumPy, trace shapes and test invalid dimensions."
+F003-CHECK,F003,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+F004-EXPLAIN,F004,v1,Explain the purpose and trace one small example: Linear algebra for learning
+F004-BUILD,F004,v1,Trace matrix multiplication and a projection with a labelled diagram and NumPy check.
+F004-CHECK,F004,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+F005-EXPLAIN,F005,v1,Explain the purpose and trace one small example: Calculus and numerical gradient checks
+F005-BUILD,F005,v1,Derive a chain-rule example and compare a finite-difference gradient.
+F005-CHECK,F005,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+F006-EXPLAIN,F006,v1,Explain the purpose and trace one small example: Probability and data uncertainty
+F006-BUILD,F006,v1,Explain a Bayes problem and test it with a small simulation.
+F006-CHECK,F006,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+F007-EXPLAIN,F007,v1,"Explain the purpose and trace one small example: ML splits, losses and baselines"
+F007-BUILD,F007,v1,Fit a tiny linear/classification baseline with held-out checks; explain leakage and error.
+F007-CHECK,F007,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+F009-EXPLAIN,F009,v1,Explain the purpose and trace one small example: Scalar autograd and chain rule
+F009-BUILD,F009,v1,"Trace a scalar graph, implement minimal derivatives, and check a changed expression."
+F009-CHECK,F009,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+F010-EXPLAIN,F010,v1,Explain the purpose and trace one small example: PyTorch tensors and tiny MLP
+F010-BUILD,F010,v1,Overfit tiny data deliberately; inspect gradients; save/reload; explain one failed training run.
+F010-CHECK,F010,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+F012-EXPLAIN,F012,v1,Explain the purpose and trace one small example: Text task fixtures and relevance labels
+F012-BUILD,F012,v1,"Create a tiny corpus and judged queries, including ambiguous and unanswerable cases."
+F012-CHECK,F012,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+F013-EXPLAIN,F013,v1,Explain the purpose and trace one small example: CPU timing and benchmark validity
+F013-BUILD,F013,v1,"Measure repeated workloads, record spread and explain timer/setup bias."
+F013-CHECK,F013,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+F014-EXPLAIN,F014,v1,Explain the purpose and trace one small example: First tested application slice
+F014-BUILD,F014,v1,"Define a user/task and working search/API slice; test validation, missing data and a failure path."
+F014-CHECK,F014,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+B001-EXPLAIN,B001,v1,"Explain the purpose and trace one small example: API, SQL and service correctness"
+B001-BUILD,B001,v1,"Build one data-backed endpoint with validation, transaction/error tests and fresh-run instructions."
+B001-CHECK,B001,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+B002-EXPLAIN,B002,v1,Explain the purpose and trace one small example: Accessible React and TypeScript feature
+B002-BUILD,B002,v1,Build one UI state flow with loading/error/empty states and tests; explain independent changes.
+B002-CHECK,B002,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+B003-EXPLAIN,B003,v1,"Explain the purpose and trace one small example: CI, release and observability"
+B003-BUILD,B003,v1,Add CI and traces/logs for one reproducible failure; test rollback or recovery.
+B003-CHECK,B003,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+B004-EXPLAIN,B004,v1,Explain the purpose and trace one small example: Approved office pilot and portfolio release
+B004-BUILD,B004,v1,Separate synthetic demo from permitted office use; measure baseline and report limits/permission.
+B004-CHECK,B004,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+C001-EXPLAIN,C001,v1,"Explain the purpose and trace one small example: DSA arrays, strings and hash maps"
+C001-BUILD,C001,v1,"Explain an invariant, code a changed problem, test boundaries and analyse cost."
+C001-CHECK,C001,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+C002-EXPLAIN,C002,v1,Explain the purpose and trace one small example: Database and networking foundations
+C002-BUILD,C002,v1,"Trace indexes, transactions and a request path; compare a failure/recovery design."
+C002-CHECK,C002,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+C003-EXPLAIN,C003,v1,Explain the purpose and trace one small example: Timed coding and design mocks
+C003-BUILD,C003,v1,"Record unseen attempt, communication, error categories and delayed retest."
+C003-CHECK,C003,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
+C004-EXPLAIN,C004,v1,Explain the purpose and trace one small example: Role evidence and application readiness
+C004-BUILD,C004,v1,Map demonstrated skills to a current role; prepare honest case stories and targeted gap work.
+C004-CHECK,C004,v1,"Check normal/boundary/failure cases and a changed example. Explain, attempt, test and later transfer; record help honestly."
